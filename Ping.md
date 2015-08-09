@@ -7,6 +7,3 @@
 **Requirements:** None
 
 **Response:** `Pong!`
-
-
-
