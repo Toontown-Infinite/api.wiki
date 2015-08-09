@@ -4,6 +4,6 @@
 
 **Requirements:** None
 
-**Response:** `Pong!`
+**Example Response:** `Pong!`
 
 **Link:** https://toontowninfinite.com/api/ping/
