@@ -2,6 +2,8 @@
 
 **Arguments:** None
 
-**Requirements:** User is authenticated by logging into the website.
+**Requirements:** The user has authenticated by using the login page.
 
-**Response:** `Pong!`
+**Example Response:** `Pong!`
+
+**Link:** https://toontowninfinite.com/api/ping-private/
