@@ -1,5 +1,3 @@
-# Ping (Private)
-
 **Methods Accepted:** `GET`, `POST`
 
 **Arguments:** None
