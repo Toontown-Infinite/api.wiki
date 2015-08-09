@@ -1,5 +1,3 @@
-# Ping
-
 **Methods Accepted:** `GET`, `POST`
 
 **Arguments:** None
