@@ -1,1 +1,1 @@
-This documentation was last updated on August 9th, 2015. Website commit 6fccb18d8c.
+This documentation was last updated on August 14th, 2015. Website commit 761152f288.
