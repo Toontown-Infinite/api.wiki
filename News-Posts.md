@@ -1,0 +1,9 @@
+**Methods Accepted:** `GET`, `POST`
+
+**Arguments:** None
+
+**Requirements:** None
+
+**Example Response:** `{"date":"August 25th, 2015 19:08 PM","story":" Test","author":"test","postId":0,"title":"The amazing test post!"}`
+
+**Link:** https://toontowninfinite.com/api/news/
